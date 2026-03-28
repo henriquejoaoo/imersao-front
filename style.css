@@ -1,0 +1,243 @@
+/* Reset and base styles */
+* {
+    /* Remove margens padrão do navegador */
+    margin: 0;
+    /* Remove preenchimento padrão do navegador */
+    padding: 0;
+    /* Inclui padding e border na largura total do elemento */
+    box-sizing: border-box;
+}
+
+body {
+    /* Cor de fundo principal usando variável para tema. */
+    --bg: #000;
+    /* Cor de texto principal usando variável para tema. */
+    --text: #fff;
+    /* Fundo de cartões/perfis para tema. */
+    --card-bg: rgba(255, 255, 255, 0.08);
+    /* Cor da borda de cartões/perfis. */
+    --card-border: rgba(255, 255, 255, 0.2);
+    /* Cor secundária para elementos de texto. */
+    --secondary: #b3b3b3;
+    /* Cor de fundo de botões para tema. */
+    --button-bg: rgba(255, 255, 255, 0.12);
+    /* Cor do texto dentro dos botões. */
+    --button-text: #fff;
+    /* Cor de fundo do botão quando hover. */
+    --button-hover: rgba(255, 255, 255, 0.2);
+    /* Sombra padrão para cards. */
+    --poof: drop-shadow(0 0 25px rgba(0, 0, 0, .4));
+
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Header styles */
+header {
+    /* Centraliza o texto horizontalmente */
+    text-align: center;
+    /* Adiciona espaço abaixo do header */
+    margin-bottom: 3rem;
+}
+
+header h1 {
+    /* Define o tamanho da fonte do título */
+    font-size: 3rem;
+    /* Define o peso (espessura) da fonte */
+    font-weight: 200;
+    /* Ajusta o espaçamento entre as letras */
+    letter-spacing: -0.05em;
+}
+
+/* Main content */
+main {
+
+    /* Ativa layout flexível para organizar os elementos */
+    display: flex;
+    /* Organiza os elementos em coluna (vertical) */
+    flex-direction: column;
+    /* Centraliza os elementos verticalmente */
+    justify-content: center;
+    /* Centraliza os elementos horizontalmente */
+    align-items: center;
+    /* Faz o main ocupar todo o espaço disponível */
+    flex-grow: 1;
+}
+
+/* Profiles navigation */
+.profiles {
+    /* Remove as bolinhas, que vêm por padrão em listas */
+    list-style: none;
+    /* Ativa layout flexível para organizar os elementos em linha */
+    display: flex;
+    /* Define o espaçamento entre cada perfil */
+    gap: 2rem;
+    /* Permite que os perfis quebrem para a próxima linha se necessário */
+    flex-wrap: wrap;
+    /* Centraliza os perfis horizontalmente */
+    justify-content: center;
+}
+
+.profile {
+    /* Centraliza o texto dentro de cada perfil */
+    text-align: center;
+}
+
+.profile button {
+    /* Remove a cor de fundo padrão do botão */
+    background: none;
+    /* Remove a borda padrão do botão */
+    border: none;
+    /* Muda o cursor para indicar que é clicável */
+    cursor: pointer;
+    /* Ativa layout flexível para organizar os elementos */
+    display: flex;
+    /* Organiza os elementos em coluna (vertical) */
+    flex-direction: column;
+    /* Centraliza os elementos horizontalmente */
+    align-items: center;
+    /* Define o espaçamento entre a imagem e o nome */
+    gap: 0.5rem;
+    /* Adiciona espaço interno ao redor do botão */
+    padding: 1rem;
+    /* Arredonda os cantos do botão */
+    border-radius: 0.5rem;
+    /* Define a transição suave de propriedades */
+    transition: all 0.3s ease;
+    /* Define a largura mínima do botão */
+    min-width: 120px;
+}
+
+.profile button:hover {
+    /* Adiciona uma cor de fundo semi-transparente ao passar o mouse */
+    background-color: rgba(255, 255, 255, 0.1);
+    /* Aumenta o tamanho do botão em 8% ao passar o mouse */
+    transform: scale(1.08);
+}
+
+.profile img {
+    /* Define a largura da imagem */
+    width: 120px;
+    /* Define a altura da imagem */
+    height: 120px;
+    /* Arredonda os cantos da imagem */
+    border-radius: 0.5rem;
+    /* Garante que a imagem preencha o espaço sem distorcer */
+    object-fit: cover;
+    /* Define uma borda transparente por padrão */
+    border: 3px solid transparent;
+    /* Define a transição suave da cor da borda */
+    transition: border-color 0.3s ease, transform 0.3s ease;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    box-shadow: var(--poof);
+}
+
+.profile button.active,
+.profile button:focus-visible {
+    border-color: #ff3b3f;
+    outline: 2px solid #ff3b3f;
+    outline-offset: 2px;
+}
+
+.profile button:hover img {
+    border-color: #f3f1f1;
+}
+
+.profile button:hover {
+    box-shadow: 0 8px 30px rgba(0,0,0,.3);
+}
+
+.profile span {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #b3b3b3;
+    transition: color 0.3s ease;
+}
+
+.profile button:hover span {
+    color: #fff;
+}
+
+/* Responsive design */
+
+/* Tablets (768px to 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .profiles {
+        gap: 1.5rem;
+    }
+
+    .profile button {
+        min-width: 110px;
+        padding: 0.8rem;
+    }
+
+    .profile img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+/* Small tablets and large mobiles (576px to 767px) */
+@media (max-width: 767px) and (min-width: 576px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .profiles {
+        gap: 1rem;
+    }
+
+    .profile button {
+        min-width: 100px;
+        padding: 0.5rem;
+    }
+
+    .profile img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+/* Small mobiles (< 576px) */
+@media (max-width: 575px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .profiles {
+        gap: 0.5rem;
+    }
+
+    .profile button {
+        min-width: 80px;
+        padding: 0.3rem;
+    }
+
+    .profile img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .profile span {
+        font-size: 1rem;
+    }
+
+    main {
+        padding: 0 1rem;
+    }
+}

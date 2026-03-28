@@ -1,0 +1,69 @@
+<!-- Define o tipo de documento, compatível com HTML5. -->
+<!DOCTYPE html>
+<!-- Abre o elemento raiz do HTML e define o idioma como português brasileiro. -->
+<html lang="pt-br">
+<head>
+    <!-- Define o conjunto de caracteres como UTF-8 para suportar acentos e caracteres especiais. -->
+    <meta charset="UTF-8">
+    <!-- Ajusta a viewport para responsividade em dispositivos móveis. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título da aba do navegador. -->
+    <title>Netflix</title>
+    <!-- Link para o arquivo de estilo CSS. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Conteúdo principal da página. -->
+    <main>
+        <!-- Cabeçalho com título. -->
+        <header>
+            <!-- Título principal da página. -->
+            <h1>Quem está assistindo?</h1>
+        </header>
+        <!-- Navegação para seleção de perfil. -->
+        <nav aria-label="Selecionar perfil">
+            <!-- Lista de perfis. -->
+            <ul class="profiles">
+                <li class="profile">
+                    <a href="netflix-plataform-main/catalogo/catalogo.html" class="perfil">
+                        <!-- Botão para selecionar o perfil Gustavo. -->
+                        <button type="button" aria-label="Selecionar Perfil 1">
+                            <img src="/assets/perfil 1.jpg" alt="O Doutor Estranho aparece centralizado e imponente com seu traje místico e capa vermelha, exibindo o Olho de Agamotto e runas mágicas brilhantes em tom verde que sugerem a manipulação do tempo.">
+                            <span>Gustavo</span>
+                        </button>
+                    </a>
+                </li>
+                <li class="profile">
+                    <a href="netflix-plataform-main/catalogo/catalogo.html" class="perfil">
+                    <!-- Botão para selecionar o perfil João Henrique. -->
+                    <button type="button" aria-label="Selecionar Perfil 2">
+                        <img src="/assets/perfil 2.jpg" alt="O Flash está em uma pose dinâmica de corrida ou salto, inclinado para a frente com os punhos cerrados, transmitindo uma sensação de velocidade extrema.">
+                        <span>João Henrique</span>
+                    </button>
+                    </a>
+                </li>
+                <li class="profile">
+                    <a href="netflix-plataform-main/catalogo/catalogo.html" class="perfil">
+                    <!-- Botão para selecionar o perfil Maria. -->
+                    <button type="button" aria-label="Selecionar Perfil 3">
+                        <img src="/assets/perfil 3.jpg" alt="A Super Girl é retratada em uma pose heroica, com seu traje icônico azul e vermelho, capa esvoaçante e o símbolo 'S' brilhando no peito, transmitindo força e determinação.">
+                        <span>Maria</span>
+                    </button>
+                    </a>
+                </li>
+                <li class="profile">
+                    <a href="netflix-plataform-main/catalogo/catalogo.html" class="perfil">
+                    <!-- Botão para selecionar o perfil Gabriel. -->
+                    <button type="button" aria-label="Selecionar Perfil 4">
+                        <img src="/assets/perfil 4.jpg" alt="O Batman é retratado em uma pose imponente, com seu traje preto e capa esvoaçante, destacando a silhueta do morcego no peito e transmitindo uma aura de mistério e vigilância.">
+                        <span>Gabriel</span>
+                    </button>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+    <!-- Importa o arquivo JavaScript que adiciona interatividade. -->
+    <script src="script.js"></script>
+</body>
+</html>
